@@ -2,3 +2,4 @@
 __pycache__/
 *.pyc
 progress.txt
+brave_profile/
