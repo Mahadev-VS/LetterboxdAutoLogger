@@ -144,6 +144,7 @@ def _ensure_live():
 def _refresh_dashboard():
     if _live:
         _live.update(_Dashboard(), refresh=True)
+        
 def show_movie(index, total, title, year, search_method="Slug", status="🔍 Searching", ):
     _dashboard_state.update(
         {
