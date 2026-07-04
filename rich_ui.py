@@ -1,6 +1,7 @@
 import atexit
 import time
 
+from ui_adapter import UIAdapter
 from rich.align import Align
 from rich import box
 from rich.console import Console, Group
@@ -115,6 +116,10 @@ def _dashboard():
         padding=(1, 2),
     )
 
+class RichUI(UIAdapter):
+
+    def __init__(self):
+        pass
 
 class _Dashboard:
     def __rich_console__(self, console, options):

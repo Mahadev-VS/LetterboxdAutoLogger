@@ -1,5 +1,5 @@
 import pandas as pd
-from ui import (
+from rich_ui import (
     increment_failures,
     show_movie,
     show_url,

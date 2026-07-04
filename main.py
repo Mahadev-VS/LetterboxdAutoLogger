@@ -6,7 +6,7 @@ import time
 from importer import load_movies, run_import
 
 from config import CDP_URL
-from ui import (
+from rich_ui import (
     show_brave_detected,
     show_connected,
     show_loaded_movies,
